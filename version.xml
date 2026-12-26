@@ -3,8 +3,8 @@
 <version>
     <application>sintaWidget</application>
     <type>plugins.blocks</type>
-    <release>1.1.0.0</release>
-    <date>2026-09-28</date>
+    <release>1.1.0.1</release>
+    <date>2026-12-26</date>
     <lazy-load>1</lazy-load>
     <class>SintaWidgetBlockPlugin</class>
 </version>
